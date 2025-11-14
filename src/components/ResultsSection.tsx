@@ -17,10 +17,10 @@ export const ResultsSection = ({
   onReset,
 }: ResultsSectionProps) => {
   return (
-    <div className="mt-8 space-y-6 animate-fadeIn">
+    <div className="mt-6 sm:mt-8 space-y-5">
       {preview && (
-        <div className="mb-6">
-          <ImagePreview preview={preview} alt="Classified" maxHeight="max-h-72" />
+        <div className="mb-5">
+          <ImagePreview preview={preview} alt="Classified" maxHeight="max-h-64" />
         </div>
       )}
 

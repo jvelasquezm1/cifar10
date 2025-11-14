@@ -23,10 +23,10 @@ export const UploadArea = ({
       onDragLeave={onDragLeave}
       onDrop={onDrop}
       onClick={() => fileInputRef.current?.click()}
-      className={`relative group border-2 border-dashed rounded-2xl p-12 text-center cursor-pointer transition-all duration-300 ${
+      className={`relative group border border-dashed rounded-xl p-8 sm:p-12 text-center cursor-pointer transition-all duration-200 ${
         isDragging
-          ? "border-purple-500 bg-purple-50/50 scale-[1.02] shadow-lg shadow-purple-500/20"
-          : "border-gray-300 dark:border-gray-600 hover:border-purple-400 hover:bg-purple-50/30 hover:scale-[1.01]"
+          ? "border-gray-400 dark:border-gray-500 bg-gray-50 dark:bg-gray-900/50"
+          : "border-gray-300 dark:border-gray-700 hover:border-gray-400 dark:hover:border-gray-600 hover:bg-gray-50/50 dark:hover:bg-gray-900/30"
       }`}
     >
       <input
@@ -38,22 +38,9 @@ export const UploadArea = ({
       />
 
       <div className="relative z-10">
-        <div
-          className={`text-7xl mb-6 transition-transform duration-300 ${
-            isDragging ? "scale-110" : "group-hover:scale-110"
-          }`}
-        >
-          📸
-        </div>
-        <h3 className="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-2">
-          {isDragging ? "¡Suelta tu imagen aquí!" : "Sube una imagen"}
-        </h3>
-        <p className="text-gray-500 dark:text-gray-400 mb-4">
-          Haz clic o arrastra tu imagen
-        </p>
-        <div className="inline-flex items-center gap-2 text-sm text-gray-400">
+        <div className="mb-4">
           <svg
-            className="w-4 h-4"
+            className="w-12 h-12 mx-auto text-gray-400 dark:text-gray-500"
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
@@ -61,11 +48,21 @@ export const UploadArea = ({
             <path
               strokeLinecap="round"
               strokeLinejoin="round"
-              strokeWidth={2}
-              d="M13 10V3L4 14h7v7l9-11h-7z"
+              strokeWidth={1.5}
+              d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"
             />
           </svg>
-          JPG, PNG, GIF - Máx. 10MB
+        </div>
+        <h3 className="text-lg sm:text-xl font-medium text-gray-900 dark:text-gray-100 mb-2">
+          {isDragging ? "Suelta tu imagen aquí" : "Sube una imagen"}
+        </h3>
+        <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">
+          Haz clic o arrastra tu imagen
+        </p>
+        <div className="inline-flex items-center gap-1.5 text-xs text-gray-400 dark:text-gray-500">
+          <span>JPG, PNG, GIF</span>
+          <span>•</span>
+          <span>Máx. 10MB</span>
         </div>
       </div>
     </div>

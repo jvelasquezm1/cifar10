@@ -44,11 +44,11 @@ function App() {
   const error = fileError || apiError;
 
   return (
-    <div>
+    <div className="min-h-screen flex items-center justify-center p-4">
       <BackgroundBlobs />
 
       {/* Main container */}
-      <div className="relative backdrop-blur-xl bg-white/80 dark:bg-gray-900/80 rounded-3xl shadow-2xl border border-white/20 p-8 sm:p-12 max-w-4xl w-full transition-all duration-500 hover:shadow-purple-500/20">
+      <div className="relative backdrop-blur-xl bg-white/90 dark:bg-gray-950/90 rounded-2xl shadow-xl border border-gray-200/50 dark:border-gray-800/50 p-6 sm:p-8 lg:p-10 max-w-4xl w-full transition-all duration-300">
         <Header />
 
         {/* Upload Area */}
